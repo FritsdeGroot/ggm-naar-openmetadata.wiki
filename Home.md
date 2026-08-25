@@ -1,4 +1,4 @@
-# GGM naar OpenMetadata — Beheerhandleiding
+# GGM naar OpenMetadata
 
 Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in een self-hosted **OpenMetadata Community Edition**-omgeving via de REST API.
 
