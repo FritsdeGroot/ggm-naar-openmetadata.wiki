@@ -45,4 +45,3 @@ export OM_JWT_TOKEN="<jwt-token-van-de-bot>"
 python3 ggm_naar_openmetadata_domains.py --versie v2.5.1
 python3 ggm_objecttypen_naar_openmetadata.py --versie v2.5.1 --alle --met-attributen --met-relaties
 ```
-
