@@ -1,4 +1,4 @@
-# GGM naar OpenMetadata
+# GGM naar OpenMetadata — Beheerhandleiding
 
 Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in een self-hosted **OpenMetadata Community Edition**-omgeving via de REST API.
 
@@ -30,6 +30,18 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 - Self-hosted **OpenMetadata 2.x** Community Edition  
   ⚠️ Versie 1.x wordt **niet** ondersteund — de `relatedTerms` API is gewijzigd tussen 1.x en 2.x
 - Een bot/service-account met `Create`/`EditAll`/`ViewAll`-rechten op: Domain, Glossary, GlossaryTerm, Classification en Tag
+
+### Linux-systeemvereiste voor Elasticsearch
+
+OpenMetadata gebruikt Elasticsearch als zoek-backend. Op een standaard Linux-installatie moet de volgende instelling worden verhoogd, anders start Elasticsearch niet:
+
+```bash
+# Permanent instellen (overleeft reboot)
+echo "vm.max_map_count=262144" | sudo tee -a /etc/sysctl.conf
+sudo sysctl -p
+```
+
+Zonder deze instelling geeft de Domains-pagina in de UI "No Domains Yet" terwijl de domeinen via de API wél zichtbaar zijn. Zie [7. Bekende foutpatronen](7.-Bekende-foutpatronen) voor meer details.
 
 ## Snel starten
 
