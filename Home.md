@@ -19,17 +19,17 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 | [9. Attributenlaag](9.-Attributenlaag) | Child glossary terms per objecttype |
 | [10. Relaties tussen objecttypen](10.-Relaties-tussen-objecttypen) | uml:Association als relatedTerms |
 | [11. Checklist](11.-Checklist) | Snelle samenvatting per scenario |
+| [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0) | EAID-matching, herkomstmetadata, runrapport, overstappen |
 
 ---
 
 ## Vereisten
 
 - Python 3.9+
-- `sudo apt-get install python3-yaml` of `pip install pyyaml --break-system-packages`
-- `pip install requests --break-system-packages`
-- Self-hosted **OpenMetadata 2.x** Community Edition  
+- `sudo apt install python3-requests python3-yaml` (of via pip: `pip install requests pyyaml --break-system-packages`)
+- Self-hosted **OpenMetadata 2.x** Community Edition (getest op 2.0.2)  
   ⚠️ Versie 1.x wordt **niet** ondersteund — de `relatedTerms` API is gewijzigd tussen 1.x en 2.x
-- Een bot/service-account met `Create`/`EditAll`/`ViewAll`-rechten op: Domain, Glossary, GlossaryTerm, Classification en Tag
+- Een bot/service-account met `Create`/`EditAll`/`ViewAll`-rechten op: Domain, Glossary, GlossaryTerm, Classification en Tag. Voor de eerste run ook `Create`/`EditAll` op Type, om de custom properties aan te maken (of doe de eerste run met een admin-token)
 
 ### Linux-systeemvereiste voor Elasticsearch
 

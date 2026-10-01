@@ -12,3 +12,4 @@
 - [9. Attributenlaag](9.-Attributenlaag)
 - [10. Relaties tussen objecttypen](10.-Relaties-tussen-objecttypen)
 - [11. Checklist](11.-Checklist)
+- [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0)
