@@ -13,3 +13,8 @@
 - [10. Relaties tussen objecttypen](10.-Relaties-tussen-objecttypen)
 - [11. Checklist](11.-Checklist)
 - [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0)
+- [13. Nieuw in v1.2.0](13.-Nieuw-in-v1.2.0)
+
+**Beheer**
+
+- [Back-up en restore](Back-up-en-restore)

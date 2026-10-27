@@ -17,9 +17,11 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 | [7. Bekende foutpatronen](7.-Bekende-foutpatronen) | Fouten en oplossingen |
 | [8. Naamconventies](8.-Naamconventies) | Objecttypen, attributen en disambiguatie |
 | [9. Attributenlaag](9.-Attributenlaag) | Child glossary terms per objecttype |
-| [10. Relaties tussen objecttypen](10.-Relaties-tussen-objecttypen) | uml:Association als relatedTerms |
+| [10. Relaties tussen objecttypen](10.-Relaties-tussen-objecttypen) | Getypeerde relaties: broader/narrower, partOf/hasPart, relatedTo |
 | [11. Checklist](11.-Checklist) | Snelle samenvatting per scenario |
 | [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0) | EAID-matching, herkomstmetadata, runrapport, overstappen |
+| [13. Nieuw in v1.2.0](13.-Nieuw-in-v1.2.0) | Getypeerde relaties, lokale afwijkingen, overstappen |
+| [Back-up en restore](Back-up-en-restore) | Back-ups met een losse MySQL-client 8.3 of hoger |
 
 ---
 
@@ -30,6 +32,7 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 - Self-hosted **OpenMetadata 2.x** Community Edition (getest op 2.0.2)  
   ⚠️ Versie 1.x wordt **niet** ondersteund — de `relatedTerms` API is gewijzigd tussen 1.x en 2.x
 - Een bot/service-account met `Create`/`EditAll`/`ViewAll`-rechten op: Domain, Glossary, GlossaryTerm, Classification en Tag. Voor de eerste run ook `Create`/`EditAll` op Type, om de custom properties aan te maken (of doe de eerste run met een admin-token)
+- Back-ups van de OpenMetadata-database met een losse MySQL-client 8.3 of hoger, niet met de mysqldump uit de OpenMetadata-containers; zie [Back-up en restore](Back-up-en-restore)
 
 ### Linux-systeemvereiste voor Elasticsearch
 
@@ -46,8 +49,8 @@ Zonder deze instelling geeft de Domains-pagina in de UI "No Domains Yet" terwijl
 ## Snel starten
 
 ```bash
-git clone https://github.com/FritsdeGroot/ggm-naar-openmetadata-.git
-cd ggm-naar-openmetadata-
+git clone https://github.com/FritsdeGroot/ggm-naar-openmetadata.git
+cd ggm-naar-openmetadata
 
 python3 extract_ggm.py --versie v2.5.1
 
