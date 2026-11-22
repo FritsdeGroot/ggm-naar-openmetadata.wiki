@@ -29,7 +29,7 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 
 - Python 3.9+
 - `sudo apt install python3-requests python3-yaml` (of via pip: `pip install requests pyyaml --break-system-packages`)
-- Self-hosted **OpenMetadata 2.x** Community Edition (getest op 2.0.2)  
+- Self-hosted **OpenMetadata 2.x** Community Edition (getest op 2.0.2; herlading zonder wijzigingen ook op 2.0.5 en 2.0.9). Aanbevolen: 2.0.9 of hoger, zie [Back-up en restore](Back-up-en-restore) voor de upgrade  
   ⚠️ Versie 1.x wordt **niet** ondersteund — de `relatedTerms` API is gewijzigd tussen 1.x en 2.x
 - Een bot/service-account met `Create`/`EditAll`/`ViewAll`-rechten op: Domain, Glossary, GlossaryTerm, Classification en Tag. Voor de eerste run ook `Create`/`EditAll` op Type, om de custom properties aan te maken (of doe de eerste run met een admin-token)
 - Back-ups van de OpenMetadata-database met een losse MySQL-client 8.3 of hoger, niet met de mysqldump uit de OpenMetadata-containers; zie [Back-up en restore](Back-up-en-restore)
