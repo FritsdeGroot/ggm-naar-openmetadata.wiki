@@ -14,6 +14,8 @@
 - [11. Checklist](11.-Checklist)
 - [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0)
 - [13. Nieuw in v1.2.0](13.-Nieuw-in-v1.2.0)
+- [14. Nieuw in v1.3.0](14.-Nieuw-in-v1.3.0)
+- [15. Upgrade naar GGM 3.0](15.-Upgrade-naar-GGM-3.0-met-OpenMetadata-2.1)
 
 **Beheer**
 

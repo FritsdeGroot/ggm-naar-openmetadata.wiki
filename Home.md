@@ -21,6 +21,7 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 | [11. Checklist](11.-Checklist) | Snelle samenvatting per scenario |
 | [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0) | EAID-matching, herkomstmetadata, runrapport, overstappen |
 | [13. Nieuw in v1.2.0](13.-Nieuw-in-v1.2.0) | Getypeerde relaties, lokale afwijkingen, overstappen |
+| [14. Nieuw in v1.3.0](14.-Nieuw-in-v1.3.0) | De `.qea` als bron, omschrijvingen die het GGM volgen, overstappen |
 | [Back-up en restore](Back-up-en-restore) | Back-ups met een losse MySQL-client 8.3 of hoger |
 
 ---
@@ -29,7 +30,7 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 
 - Python 3.9+
 - `sudo apt install python3-requests python3-yaml` (of via pip: `pip install requests pyyaml --break-system-packages`)
-- Self-hosted **OpenMetadata 2.x** Community Edition (getest op 2.0.2; herlading zonder wijzigingen ook op 2.0.5 en 2.0.9). Aanbevolen: 2.0.9 of hoger, zie [Back-up en restore](Back-up-en-restore) voor de upgrade  
+- Self-hosted **OpenMetadata 2.x** Community Edition (getest op 2.1.1; eerdere versies van de pipeline op 2.0.2–2.1.0). Aanbevolen: 2.1.1 of hoger. Laad een nieuwe GGM-versie in een servicewindow, zie [15. Upgrade naar GGM 3.0](15.-Upgrade-naar-GGM-3.0-met-OpenMetadata-2.1). Voor de upgrade van OpenMetadata zelf: zie [Back-up en restore](Back-up-en-restore)  
   ⚠️ Versie 1.x wordt **niet** ondersteund — de `relatedTerms` API is gewijzigd tussen 1.x en 2.x
 - Een bot/service-account met `Create`/`EditAll`/`ViewAll`-rechten op: Domain, Glossary, GlossaryTerm, Classification en Tag. Voor de eerste run ook `Create`/`EditAll` op Type, om de custom properties aan te maken (of doe de eerste run met een admin-token)
 - Back-ups van de OpenMetadata-database met een losse MySQL-client 8.3 of hoger, niet met de mysqldump uit de OpenMetadata-containers; zie [Back-up en restore](Back-up-en-restore)
@@ -52,11 +53,11 @@ Zonder deze instelling geeft de Domains-pagina in de UI "No Domains Yet" terwijl
 git clone https://github.com/FritsdeGroot/ggm-naar-openmetadata.git
 cd ggm-naar-openmetadata
 
-python3 extract_ggm.py --versie v2.5.1
+python3 extract_ggm_qea.py --versie v3.0.0
 
 export OM_HOST="http://<jouw-openmetadata-ip>:8585"
 export OM_JWT_TOKEN="<jwt-token-van-de-bot>"
 
-python3 ggm_naar_openmetadata_domains.py --versie v2.5.1
-python3 ggm_objecttypen_naar_openmetadata.py --versie v2.5.1 --alle --met-attributen --met-relaties
+python3 ggm_naar_openmetadata_domains.py --versie v3.0.0
+python3 ggm_objecttypen_naar_openmetadata.py --versie v3.0.0 --alle --met-attributen --met-relaties
 ```
