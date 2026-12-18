@@ -21,7 +21,7 @@ Scripts en bronbestanden om het **Gemeentelijk Gegevensmodel (GGM)** te laden in
 | [11. Checklist](11.-Checklist) | Snelle samenvatting per scenario |
 | [12. Nieuw in v1.1.0](12.-Nieuw-in-v1.1.0) | EAID-matching, herkomstmetadata, runrapport, overstappen |
 | [13. Nieuw in v1.2.0](13.-Nieuw-in-v1.2.0) | Getypeerde relaties, lokale afwijkingen, overstappen |
-| [14. Nieuw in v1.3.0](14.-Nieuw-in-v1.3.0) | De `.qea` als bron, omschrijvingen die het GGM volgen, overstappen; correctie v1.3.1 |
+| [14. Nieuw in v1.3](14.-Nieuw-in-v1.3) | v1.3.0: de `.qea` als bron, omschrijvingen die het GGM volgen, overstappen; v1.3.1: correctie domeinmapping |
 | [Back-up en restore](Back-up-en-restore) | Back-ups met een losse MySQL-client 8.3 of hoger |
 
 ---
